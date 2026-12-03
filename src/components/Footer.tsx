@@ -339,12 +339,18 @@ export default function Footer() {
             </div>
 
             {/* Links & Scroll to top */}
-            <div className="flex items-center gap-4">
+            <div className="flex flex-wrap items-center justify-center gap-4">
+              <Link
+                href="/pocket-workshop/privacy-policy"
+                className="text-gray-500 hover:text-white text-xs sm:text-sm transition-colors"
+              >
+                Pocket Workshop privacy
+              </Link>
               <Link
                 href="/ghosttag/privacy-policy"
                 className="text-gray-500 hover:text-white text-xs sm:text-sm transition-colors"
               >
-                Privacy
+                GhostTag privacy
               </Link>
               <Link
                 href="#"

@@ -19,6 +19,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
     { url: `${BASE_URL}/ghosttag`, lastModified: now, changeFrequency: "monthly", priority: 0.7 },
 
+    {
+      url: `${BASE_URL}/pocket-workshop/privacy-policy`,
+      lastModified: new Date("2026-12-03"),
+      changeFrequency: "yearly",
+      priority: 0.7,
+    },
+
     // ── Anchor sections (treated as separate signals by some crawlers) ──────
     {
       url: `${BASE_URL}/#about`,
