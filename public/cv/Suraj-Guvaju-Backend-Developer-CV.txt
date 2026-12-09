@@ -1,0 +1,128 @@
+SURAJ GUVAJU
+
+Backend Developer
+
+Kathmandu, Nepal · +977 9841951005 · surajguvaju0@gmail.com
+
+surajguvaju.com.np · github.com/surajguvaju079 · linkedin.com/in/surajguvaju
+
+PROFESSIONAL SUMMARY
+
+Backend and full-stack engineer working with Node.js, Express, NestJS, PostgreSQL, Prisma, MongoDB, and Redis. Builds authenticated APIs and operational workflows for logistics, marketplaces, restaurant systems, and real-time applications. Hands-on with synchronization, background processing, structured logging, database backups, and Docker-based delivery.
+
+TECHNICAL SKILLS
+
+Languages & APIs:TypeScript, JavaScript, SQL, Python, Node.js, Express, NestJS, REST, Socket.IO
+
+Data:PostgreSQL, Prisma, MongoDB, Redis, SQLite, cursor/delta synchronization, background jobs
+
+Reliability:Authentication, role permissions, request logging, request IDs, centralized errors, database backups
+
+Delivery:Docker, Docker Compose, Nginx, AWS EC2, S3-compatible storage, GitHub Actions, Linux, Git
+
+PROFESSIONAL EXPERIENCE
+
+Team Bhariya
+
+2026–Present
+
+Project Lead / Full-Stack Engineer
+
+Lead engineering contributions across Express/MongoDB APIs, a React Native app, and Next.js administration for a live logistics platform.
+
+Delivered order-status controls, invoice generation/storage, promotions, and administrative features.
+
+Improved backend query behavior and operational workflows; worked on notification reliability and mobile release delivery.
+
+Geek Tech Solutions
+
+2025–2026
+
+Project Lead / Full-Stack Engineer
+
+Designed offline-first POS data coordination using cursor/delta synchronization and queued operations.
+
+Developed real-time ordering and local/remote workflows for restaurant operations, alongside Android printing and barcode integration.
+
+Reviewed code, mentored interns, contributed to technical interviews, and coordinated delivery.
+
+Geek Tech Solutions
+
+2025
+
+Apprentice Full-Stack Engineer
+
+Developed frontend and full-stack restaurant-software features, progressing into synchronization and operational workflows.
+
+Yojana Solutions
+
+2024–2025
+
+React Native Developer Intern
+
+Integrated typed oRPC APIs for the Sajilo Nirman React Native app; implemented paginated messaging, replies, reactions, and attachments.
+
+Suraj Guvaju
+Backend Developer
+
+SELECTED ENGINEERING PROJECTS
+
+GadiBazar — Vehicle Marketplace
+
+Express · Prisma · PostgreSQL · AWS EC2 · Docker
+
+Built vehicle listings, account verification, approval, auction, enquiry, and transaction-administration workflows.
+
+Deployed an EC2 Ubuntu stack with Docker Compose, Nginx, PostgreSQL, and MinIO; implemented GitHub Actions deployment using AWS IAM/OIDC, request logging, and backup tooling. The deployed infrastructure is staging-named.
+
+surajguvaju.com.np
+
+Smart Bus — Real-Time Tracking & ETA
+
+Node.js · Socket.IO · Redis Streams · PostgreSQL · Python
+
+Built room-based live tracking, Redis event processing, and batched PostgreSQL location writes with throttled passenger updates.
+
+Integrated a Python/FastAPI ETA service using a Random Forest regressor. Academic implementation; no commercial ML performance is claimed.
+
+github.com/surajguvaju079/smart-bus-backend
+
+GhostTag — Temporary Social Rooms
+
+React Native · Expo · NestJS · PostgreSQL · Redis
+
+Developing an Expo app and NestJS API for temporary rooms, memberships, and real-time social interactions.
+
+Use Prisma-backed persistent state, Redis, Socket.IO, shared TypeScript contracts, and background lifecycle processing. Personal project in development.
+
+github.com/surajguvaju079/ghosttag
+
+TEACHING & COORDINATION
+
+Access Academy
+
+2022–Present
+
+Computer Science Tutor & Coordinator
+
+Teach computer science and programming, coordinate educational activities, and contribute to website and digital operations.
+
+EDUCATION
+
+B.E., Computer Engineering
+
+2023–2027 (expected)
+
+Kathford International College of Engineering & Management, Tribhuvan University
+
++2 Science
+
+GPA: 3.7/4.0
+
+Bridgewater International College
+
+SEE
+
+GPA: 4.0/4.0
+
+Oxford Practical English School

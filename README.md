@@ -1,36 +1,49 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Suraj Guvaju — Portfolio & CV library
 
-## Getting Started
+A Next.js portfolio with a filterable project gallery, individual engineering case studies, and four role-specific CVs. Existing GhostTag app links, legal pages, and Pocket Workshop privacy content are retained.
 
-First, run the development server:
+## Development
 
-```bash
+```sh
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Production checks
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```sh
+npm run build -- --webpack
+npm start
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+The build type-checks the application and generates the portfolio, 14 case studies, the CV library, and four printable CV pages. Fonts and project imagery are served locally.
 
-## Learn More
+## Content
 
-To learn more about Next.js, take a look at the following resources:
+- `src/lib/portfolio.ts`: identity, contact links, project details, experience, skills, and workshop archive.
+- `src/lib/resumes.ts`: four distinct CV versions and education. Update these whenever career facts change.
+- `docs/portfolio-sources.json`: master-CV provenance, repository review, screenshot origins, and scope notes.
+- `public/projects/`: genuine project/browser/gameplay captures. Abstract visuals are labelled engineering overviews.
+- `public/cv/`: ready-to-send PDFs, editable Word documents, plain-text copies, and a combined download pack.
+- `public/resume.pdf`: compatibility copy of the full-stack CV for old download links.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Career facts follow the user-supplied master CV. Professional contributions, academic work, early-stage projects, and deployed environments have explicit scope. Do not reintroduce placeholder testimonials, invented metrics, unsupported skills, or claims that template deployment workflows are operating infrastructure.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Regenerate CV documents and run browser checks
 
-## Deploy on Vercel
+Build the site first. The export script uses Python Playwright and an installed Chromium browser. The browser/export dependency is development tooling, not a production dependency:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+```sh
+python3 -m pip install playwright
+python3 -m playwright install chromium
+npm run build -- --webpack
+python3 scripts/portfolio-browser.py
+```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+If needed, point `PORTFOLIO_CHROMIUM` at an existing Chromium executable. The script starts an owned production server on `127.0.0.1:3100`, exercises the gallery, checks local routes and mobile navigation, exports the four CVs, creates the download ZIP, and shuts down that server. QA screenshots and the report go to `/tmp/portfolio-qa` by default; override with `PORTFOLIO_QA_DIR`.
+
+The PDFs use selectable text in a single-column A4 layout. Browser printing hides site navigation and controls. The Word copies are intentionally simple and editable; pagination can vary between Word processors. CV files are committed exports: regenerate them after changing CV content or print styling.
+
+## Publishing
+
+This change updates the existing repository. It does not change hosting providers or automatically publish the site. Use the repository’s existing deployment process after reviewing the changes. Dynamic GhostTag invite and Android association routes require a server-capable Next.js host.

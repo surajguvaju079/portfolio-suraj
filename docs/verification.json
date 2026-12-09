@@ -1,0 +1,48 @@
+{
+  "checks": [
+    "Project filters and expanded gallery",
+    "Desktop rendering and all featured images loaded",
+    "Sitemap pages return HTTP 200, including existing app policies",
+    "CV selection and keyboard tab navigation",
+    "Mobile menu, anchor navigation, and no horizontal overflow at 390px and 320px",
+    "All PDF download URLs serve application/pdf; mobile CV pages fit"
+  ],
+  "pdfs": [
+    "public/cv/Suraj-Guvaju-App-Developer-CV.pdf",
+    "public/cv/Suraj-Guvaju-Backend-Developer-CV.pdf",
+    "public/cv/Suraj-Guvaju-Full-Stack-Developer-CV.pdf",
+    "public/cv/Suraj-Guvaju-Devops-Engineer-CV.pdf"
+  ],
+  "pages": [
+    "/",
+    "/cv",
+    "/cv/app-developer",
+    "/cv/backend-developer",
+    "/cv/full-stack-developer",
+    "/cv/devops-engineer",
+    "/work/team-bhariya",
+    "/work/gadibazar",
+    "/work/ghosttag",
+    "/work/govassist",
+    "/work/classora",
+    "/work/pocket-workshop",
+    "/work/lenden-pos",
+    "/work/vyomnix-cms",
+    "/work/smart-bus",
+    "/work/sajilo-nirman",
+    "/work/nipponbashi",
+    "/work/standard-interior",
+    "/work/trailmaker",
+    "/work/vehicle-data-mining",
+    "/ghosttag",
+    "/ghosttag/privacy-policy",
+    "/ghosttag/child-safety-standards",
+    "/ghosttag/terms-of-service",
+    "/ghosttag/community-guidelines",
+    "/pocket-workshop/privacy-policy"
+  ],
+  "browser_errors": [],
+  "verifiedAt": "2026-12-09",
+  "pdfValidation": "Each of four PDFs has two A4 pages with selectable text; contact, education, and employer text were checked.",
+  "wordValidation": "Four DOCX containers and their XML structures validated; ZIP includes four PDFs, four DOCX copies, and four text copies."
+}

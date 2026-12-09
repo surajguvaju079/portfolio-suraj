@@ -1,0 +1,113 @@
+{
+  "reviewed": "2026-12-09",
+  "identityAndCareer": {
+    "source": "User-supplied Suraj_Guvaju_Master_Resume_Impact_2026.pdf",
+    "notes": "Education, contact details, employment dates, titles, POS work, teaching, and professional contributions follow this document. Dated traffic and notification estimates were omitted. The reference PDF is not copied into the public website."
+  },
+  "content": {
+    "projects": "src/lib/portfolio.ts",
+    "roleSpecificCVs": "src/lib/resumes.ts",
+    "policy": "Do not infer production traffic, client counts, measured reliability, live model availability, or professional certifications from source code. Preserve team-contribution and academic/in-development scope. Do not publish private repository URLs or customer records."
+  },
+  "screenshots": [
+    {
+      "asset": "bhariya.webp",
+      "source": "https://teambhariya.com",
+      "kind": "Public website browser capture",
+      "owner": "Team Bhariya"
+    },
+    {
+      "asset": "gadibazar.webp",
+      "source": "gadibazar-frontend local application",
+      "kind": "Local public landing page capture",
+      "notes": "gadibazar.com was a parked domain at review time and is not used as the project URL."
+    },
+    {
+      "asset": "ghosttag.webp",
+      "source": "ghosttag/docs/design/ghosttag-home-preview.png",
+      "kind": "Existing repository browser preview",
+      "notes": "Not an Android device or store screenshot."
+    },
+    {
+      "asset": "classora.webp",
+      "source": "academic-team-match/docs/school/screenshots/teacher-desktop.png",
+      "kind": "Existing local application capture",
+      "notes": "Fictional demonstration identities and records."
+    },
+    {
+      "asset": "govassist.webp",
+      "source": "gov-assist/gov-assist-frontend local citizen workspace",
+      "kind": "Local application capture",
+      "notes": "Frontend-only document workspace with an empty library. No running document service or model inference is implied."
+    },
+    {
+      "asset": "pocket-town.webp",
+      "source": "games/pocket-workshop/build/town-art-432x900.png",
+      "kind": "Existing gameplay capture",
+      "notes": "Predates the latest campaign expansion."
+    },
+    {
+      "asset": "pocket-puzzle.webp",
+      "source": "games/pocket-workshop/build/five-pair-flow-432x900.png",
+      "kind": "Existing gameplay capture",
+      "notes": "Predates the latest campaign expansion."
+    },
+    {
+      "asset": "nipponbashi.webp",
+      "source": "https://nipponbashi.com.np",
+      "kind": "Public website browser capture",
+      "owner": "NipponBashi"
+    },
+    {
+      "asset": "standard-interior.webp",
+      "source": "https://standardinterior.com.np",
+      "kind": "Public website browser capture",
+      "owner": "Standard Interior"
+    }
+  ],
+  "repositoryReview": {
+    "professional": [
+      "team-bhariya-mobile-app",
+      "team-bhariya-web-app",
+      "team-bhariya-backend",
+      "gadibazar-frontend",
+      "gadibazar-backend",
+      "gadibazar-mobile-app"
+    ],
+    "productsAndAcademicWork": [
+      "ghosttag",
+      "gov-assist",
+      "academic-team-match",
+      "vyomnix-cms",
+      "smart-bus-backend",
+      "ISMH",
+      "games/pocket-workshop",
+      "games/tiny-factory",
+      "whitesync"
+    ],
+    "websites": [
+      "nipponbashi",
+      "landing-page",
+      "trailmaker-consultancy",
+      "vyomnix-webiste"
+    ],
+    "studies": [
+      "data-mining-used-vehicle",
+      "data-mininig-labs",
+      "predict-driver-churn",
+      "predict-driver-earning",
+      "predict-house-prices",
+      "random-forest-classifier",
+      "driver-analytics",
+      "rmi-java",
+      "xgboost",
+      "cn"
+    ],
+    "selection": "Substantive projects have case studies. Smaller studies are in the workshop archive. Empty scaffolds, utility folders, duplicate frontends, and tutorials are not promoted as shipped products. The public GitHub repository list was also reviewed."
+  },
+  "font": {
+    "family": "Plus Jakarta Sans",
+    "delivery": "Self-hosted",
+    "license": "src/app/fonts/OFL.txt (font); src/app/fonts/LICENSE (Expo package)"
+  }
+}

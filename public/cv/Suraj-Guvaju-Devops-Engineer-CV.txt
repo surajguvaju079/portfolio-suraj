@@ -1,0 +1,126 @@
+SURAJ GUVAJU
+
+DevOps Engineer
+
+Kathmandu, Nepal · +977 9841951005 · surajguvaju0@gmail.com
+
+surajguvaju.com.np · github.com/surajguvaju079 · linkedin.com/in/surajguvaju
+
+PROFESSIONAL SUMMARY
+
+Software engineer with hands-on application deployment and delivery experience across AWS EC2, Ubuntu, Docker Compose, Nginx, GitHub Actions, IAM/OIDC, and S3-compatible storage. Builds the application workflows behind deployments, including structured logging, request tracing, PostgreSQL backups, mobile releases, and operational documentation. Brings backend context to infrastructure and release work.
+
+TECHNICAL SKILLS
+
+Infrastructure:AWS EC2, Ubuntu/Linux, Docker, Docker Compose, Nginx, S3-compatible storage, MinIO
+
+Delivery & identity:GitHub Actions, CI/CD, AWS IAM/OIDC deployment, EAS Build/Update, Git
+
+Operations:Structured logs, request IDs, health checks, PostgreSQL backup tooling, restore rehearsals
+
+Application context:TypeScript, JavaScript, Python, Node.js, Express, PostgreSQL, MongoDB, Redis
+
+PROFESSIONAL EXPERIENCE
+
+Team Bhariya
+
+2026–Present
+
+Project Lead / Full-Stack Engineer
+
+Contribute across the mobile, backend, and web components of a live logistics platform, with responsibility for release-related application workflows.
+
+Implemented EAS build/update delivery, Android App Links, version enforcement, and OTP/password-reset navigation.
+
+Worked on notification reliability, backend query behavior, invoice storage, and operational administration.
+
+Geek Tech Solutions
+
+2025–2026
+
+Project Lead / Full-Stack Engineer
+
+Developed POS synchronization and queued-operation workflows for unreliable network conditions.
+
+Built Android hardware integrations and real-time ordering; coordinated product delivery, code review, and technical mentoring.
+
+Geek Tech Solutions
+
+2025
+
+Apprentice Full-Stack Engineer
+
+Built frontend and full-stack restaurant-software features, progressing into synchronization and operational workflows.
+
+Yojana Solutions
+
+2024–2025
+
+React Native Developer Intern
+
+Integrated typed APIs and supported Android builds for the Sajilo Nirman marketplace app.
+
+Suraj Guvaju
+DevOps Engineer
+
+SELECTED ENGINEERING PROJECTS
+
+GadiBazar — Vehicle Marketplace
+
+Express · Prisma · PostgreSQL · AWS EC2 · Docker
+
+Built vehicle listings, account verification, approval, auction, enquiry, and transaction-administration workflows.
+
+Deployed an EC2 Ubuntu stack with Docker Compose, Nginx, PostgreSQL, and MinIO; implemented GitHub Actions deployment using AWS IAM/OIDC, request logging, and backup tooling. The deployed infrastructure is staging-named.
+
+surajguvaju.com.np
+
+Vyomnix CMS — Multi-Tenant Content Platform
+
+Express · MongoDB · GraphQL · Docker · GitHub Actions
+
+Developed tenant-scoped content and publishing workflows, media handling, and public content delivery.
+
+Added readiness/liveness checks, request IDs, integration checks, and a database backup/restore rehearsal in CI. Project in development.
+
+surajguvaju.com.np
+
+Smart Bus — Real-Time Tracking & ETA
+
+Node.js · Socket.IO · Redis Streams · PostgreSQL · Python
+
+Built room-based live tracking, Redis event processing, and batched PostgreSQL location writes with throttled passenger updates.
+
+Integrated a Python/FastAPI ETA service using a Random Forest regressor. Academic implementation; no commercial ML performance is claimed.
+
+github.com/surajguvaju079/smart-bus-backend
+
+TEACHING & COORDINATION
+
+Access Academy
+
+2022–Present
+
+Computer Science Tutor & Coordinator
+
+Teach computer science and programming, coordinate educational activities, and contribute to website and digital operations.
+
+EDUCATION
+
+B.E., Computer Engineering
+
+2023–2027 (expected)
+
+Kathford International College of Engineering & Management, Tribhuvan University
+
++2 Science
+
+GPA: 3.7/4.0
+
+Bridgewater International College
+
+SEE
+
+GPA: 4.0/4.0
+
+Oxford Practical English School

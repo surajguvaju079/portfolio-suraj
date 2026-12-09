@@ -1,0 +1,130 @@
+SURAJ GUVAJU
+
+App Developer
+
+Kathmandu, Nepal · +977 9841951005 · surajguvaju0@gmail.com
+
+surajguvaju.com.np · github.com/surajguvaju079 · linkedin.com/in/surajguvaju
+
+PROFESSIONAL SUMMARY
+
+Mobile and full-stack engineer building React Native/Expo applications for logistics, construction marketplaces, and restaurant operations. Experienced with messaging, push notifications, deep linking, EAS releases, offline-first synchronization, and Kotlin-based Android hardware integration. Contributes across mobile UI, typed APIs, backend workflows, code review, and technical mentoring.
+
+TECHNICAL SKILLS
+
+Mobile:React Native, Expo, Expo Router, EAS Build/Update, Android App Links, push notifications
+
+Languages & UI:TypeScript, JavaScript, Kotlin, React, Next.js, Tailwind CSS
+
+Integration & data:REST APIs, oRPC, Socket.IO, Node.js, Express, NestJS, SQLite, PostgreSQL, MongoDB
+
+Engineering:Offline synchronization, queued operations, thermal printing, barcode workflows, Git, Docker
+
+PROFESSIONAL EXPERIENCE
+
+Team Bhariya
+
+2026–Present
+
+Project Lead / Full-Stack Engineer
+
+Lead mobile, backend, and web contributions to a live logistics platform using React Native/Expo, Express, MongoDB, and Next.js.
+
+Implemented Android App Links, OTP/password-reset navigation, version enforcement, and EAS build/update release workflows.
+
+Worked on push-notification reliability, order-status flows, and invoice generation and storage.
+
+Geek Tech Solutions
+
+2025–2026
+
+Project Lead / Full-Stack Engineer
+
+Developed offline-first POS coordination with cursor/delta updates, queued operations, and real-time ordering.
+
+Built Kotlin-based Android thermal-printer and barcode integrations, interactive floor/table layouts, and QR ordering workflows.
+
+Mentored interns, reviewed code, participated in technical interviews, and coordinated product delivery.
+
+Geek Tech Solutions
+
+2025
+
+Apprentice Full-Stack Engineer
+
+Built frontend and full-stack restaurant-software features, progressing into synchronization and hardware-integration responsibilities.
+
+Yojana Solutions
+
+2024–2025
+
+React Native Developer Intern
+
+Contributed to the Sajilo Nirman construction-materials marketplace app using React Native.
+
+Implemented paginated messaging history, reply navigation, reactions, and attachments; integrated typed oRPC APIs and supported Android builds.
+
+Suraj Guvaju
+App Developer
+
+SELECTED ENGINEERING PROJECTS
+
+GhostTag — Temporary Social Rooms
+
+React Native · Expo · NestJS · PostgreSQL · Redis
+
+Developing an Expo app and NestJS API for temporary rooms, memberships, and real-time social interactions.
+
+Use Prisma-backed persistent state, Redis, Socket.IO, shared TypeScript contracts, and background lifecycle processing. Personal project in development.
+
+github.com/surajguvaju079/ghosttag
+
+Pocket Workshop — Android Puzzle Game
+
+Godot · GDScript · Android · AdMob
+
+Built a portrait routing puzzle with a 300-stage campaign, local progression, saved onboarding, and optional rewarded-ad hint credits.
+
+Added route-validation scripts and Android build/release documentation. Personal project in release preparation.
+
+github.com/surajguvaju079/pocket-workshop
+
+Smart Bus — Real-Time Tracking & ETA
+
+Node.js · Socket.IO · Redis Streams · PostgreSQL · Python
+
+Built room-based live tracking, Redis event processing, and batched PostgreSQL location writes with throttled passenger updates.
+
+Integrated a Python/FastAPI ETA service using a Random Forest regressor. Academic implementation; no commercial ML performance is claimed.
+
+github.com/surajguvaju079/smart-bus-backend
+
+TEACHING & COORDINATION
+
+Access Academy
+
+2022–Present
+
+Computer Science Tutor & Coordinator
+
+Teach computer science and programming, coordinate educational activities, and contribute to website and digital operations.
+
+EDUCATION
+
+B.E., Computer Engineering
+
+2023–2027 (expected)
+
+Kathford International College of Engineering & Management, Tribhuvan University
+
++2 Science
+
+GPA: 3.7/4.0
+
+Bridgewater International College
+
+SEE
+
+GPA: 4.0/4.0
+
+Oxford Practical English School

@@ -1,0 +1,130 @@
+SURAJ GUVAJU
+
+Full-Stack Developer
+
+Kathmandu, Nepal · +977 9841951005 · surajguvaju0@gmail.com
+
+surajguvaju.com.np · github.com/surajguvaju079 · linkedin.com/in/surajguvaju
+
+PROFESSIONAL SUMMARY
+
+Full-stack software engineer and project lead delivering logistics, marketplace, restaurant POS, and mobile products. Works across React/Next.js, React Native/Expo, Node.js, relational and document databases, and Docker-based infrastructure. Experienced with offline-first synchronization, real-time workflows, native Android integrations, code review, and mentoring.
+
+TECHNICAL SKILLS
+
+Languages:TypeScript, JavaScript, Python, Kotlin, SQL
+
+Web & mobile:React, Next.js, React Native, Expo, Expo Router, Tailwind CSS, EAS Build/Update
+
+Backend & data:Node.js, Express, NestJS, REST, Socket.IO, PostgreSQL, Prisma, MongoDB, Redis, SQLite
+
+Cloud & delivery:AWS EC2, Docker Compose, Nginx, GitHub Actions, IAM/OIDC, S3-compatible storage, Linux
+
+PROFESSIONAL EXPERIENCE
+
+Team Bhariya
+
+2026–Present
+
+Project Lead / Full-Stack Engineer
+
+Lead engineering contributions across a React Native/Expo app, Node.js/Express APIs, MongoDB, and Next.js administration for a live logistics platform.
+
+Delivered order-status controls, invoices, promotions, and administrative features; improved backend queries and operational workflows.
+
+Implemented Android App Links, OTP/password-reset navigation, version enforcement, and EAS release workflows; worked on notification reliability.
+
+Geek Tech Solutions
+
+2025–2026
+
+Project Lead / Full-Stack Engineer
+
+Built Lenden POS workflows with offline-first synchronization, cursor/delta updates, queued operations, and real-time ordering.
+
+Developed Kotlin thermal-printer/barcode integrations, interactive floor/table layouts, and QR ordering experiences.
+
+Mentored interns, reviewed code, contributed to technical interviews, and coordinated product delivery.
+
+Geek Tech Solutions
+
+2025
+
+Apprentice Full-Stack Engineer
+
+Developed frontend and full-stack restaurant-software features, progressing into synchronization, hardware, and operational responsibilities.
+
+Yojana Solutions
+
+2024–2025
+
+React Native Developer Intern
+
+Contributed messaging, paginated history, reply navigation, reactions, and attachments to Sajilo Nirman; integrated typed oRPC APIs and supported Android builds.
+
+Suraj Guvaju
+Full-Stack Developer
+
+SELECTED ENGINEERING PROJECTS
+
+GadiBazar — Vehicle Marketplace
+
+Express · Prisma · PostgreSQL · AWS EC2 · Docker
+
+Built vehicle listings, account verification, approval, auction, enquiry, and transaction-administration workflows.
+
+Deployed an EC2 Ubuntu stack with Docker Compose, Nginx, PostgreSQL, and MinIO; implemented GitHub Actions deployment using AWS IAM/OIDC, request logging, and backup tooling. The deployed infrastructure is staging-named.
+
+surajguvaju.com.np
+
+GovAssist Nepal — Document Intelligence
+
+Next.js · Python · FastAPI · SQLite
+
+Built English/Nepali citizen workflows, authenticated document administration, PDF indexing, and answers with original passages and page references.
+
+The academic MVP runs an explicitly labelled lexical/extractive baseline; optional local model integrations are separate adapters.
+
+github.com/surajguvaju079/gov-assist-frontend
+
+Client Websites — NipponBashi, Standard Interior & Trailmaker
+
+Next.js · React · TypeScript · Responsive UI · SEO
+
+Shipped responsive websites for a language institute, an interior design studio, and an education consultancy, including service content, navigation, enquiry interactions, and search metadata.
+
+surajguvaju.com.np/#projects
+
+TEACHING & COORDINATION
+
+Access Academy
+
+2022–Present
+
+Computer Science Tutor & Coordinator
+
+Teach computer science and programming, coordinate educational activities, and contribute to website and digital operations.
+
+EDUCATION
+
+B.E., Computer Engineering
+
+2023–2027 (expected)
+
+Kathford International College of Engineering & Management, Tribhuvan University
+
++2 Science
+
+GPA: 3.7/4.0
+
+Bridgewater International College
+
+SEE
+
+GPA: 4.0/4.0
+
+Oxford Practical English School
+
+ADDITIONAL WORK
+
+Academic data-mining study covering regression, classification, clustering, and association analysis on a reproducible 50,000-record used-vehicle sample. Additional project details and repositories are available at surajguvaju.com.np.
