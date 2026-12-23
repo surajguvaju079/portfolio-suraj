@@ -339,3 +339,34 @@
     border-radius: 10px;
   }
 }
+
+/* The outer screens fan out from the same base; full-size viewing stays upright. */
+.phones {
+  position: relative;
+  container-type: inline-size;
+}
+.showcase[data-layout] .phones > .phone {
+  position: absolute;
+  top: 8%;
+  left: 50%;
+  width: auto;
+  max-width: none;
+  height: min(72%, 54cqw);
+  transform: translateX(-50%) rotate(var(--fan-angle, 0deg));
+  transform-origin: 50% 100%;
+}
+.phone[data-fan="left"] {
+  --fan-angle: -45deg;
+  z-index: 1;
+}
+.phone[data-fan="center"] {
+  --fan-angle: 0deg;
+  z-index: 3;
+}
+.phone[data-fan="right"] {
+  --fan-angle: 45deg;
+  z-index: 2;
+}
+.showcase[data-theme="sajilo"] {
+  background: linear-gradient(140deg, #ffedd7, #f1d1ba);
+}

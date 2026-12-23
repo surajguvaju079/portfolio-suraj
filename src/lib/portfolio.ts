@@ -28,6 +28,7 @@ export type Project = {
   summary: string;
   role: string;
   status: string;
+  releaseState?: "live" | "deployed" | "development" | "academic";
   stack: string[];
   screenshots?: ProjectScreenshot[];
   linkLabel?: string;
@@ -45,7 +46,7 @@ export type Project = {
   scope: string;
 };
 
-export const projects: Project[] = [
+const projectCatalog: Project[] = [
   {
     slug: "team-bhariya",
     name: "Team Bhariya",
@@ -56,6 +57,7 @@ export const projects: Project[] = [
       "From a pickup request to the final invoice. Mobile, web, and backend engineering for a working logistics platform.",
     role: "Project Lead / Full-Stack Engineer",
     status: "Professional work · Live platform",
+    releaseState: "live",
     stack: ["React Native", "Expo", "Next.js", "Express", "MongoDB"],
     theme: "bhariya",
     context:
@@ -72,10 +74,10 @@ export const projects: Project[] = [
       "Professional team contribution. This case study describes my engineering responsibilities; it does not claim sole ownership of the platform or its design.",
     screenshots: [
       {
-        src: "/projects/bhariya-web.png",
-        alt: "Team Bhariya public logistics website",
-        width: 1882,
-        height: 949,
+        src: "/projects/bhariya-live.png",
+        alt: "Team Bhariya live logistics website",
+        width: 1440,
+        height: 1000,
         kind: "web",
       },
       {
@@ -102,7 +104,7 @@ export const projects: Project[] = [
     ],
     link: "https://www.teambhariya.com",
     imageNote:
-      "Website and mobile screenshots supplied by the project owner. Wallet balances are hidden. The freight dashboard is an emulator capture.",
+      "Fresh public website capture and owner-supplied mobile screenshots. Wallet balances are hidden. The freight dashboard is an emulator capture.",
   },
   {
     slug: "gadibazar",
@@ -114,6 +116,7 @@ export const projects: Project[] = [
       "Vehicle listings, verification, auctions, and exchanges—with the backend and deployment work to support them.",
     role: "Backend & Deployment Engineering",
     status: "Deployed project · Staging infrastructure",
+    releaseState: "deployed",
     stack: [
       "TypeScript",
       "Express",
@@ -122,11 +125,9 @@ export const projects: Project[] = [
       "Docker",
       "AWS EC2",
     ],
-    image: "/projects/gadibazar.webp",
-    imageAlt:
-      "GadiBazar vehicle marketplace interface from the local application",
-    imageNote:
-      "Local application preview. No live customer or identity-verification records are displayed.",
+    image: "/projects/gadibazar-live.png",
+    imageAlt: "GadiBazar deployed vehicle marketplace website",
+    imageNote: "Fresh public website capture of the deployed marketplace.",
     theme: "gadibazar",
     context:
       "GadiBazar brings vehicle discovery, account verification, listing approval, bidding, and exchange negotiation into a connected administrative workflow.",
@@ -152,6 +153,7 @@ export const projects: Project[] = [
       "A mobile-first social app built around temporary rooms, short conversations, and a deliberately small public identity.",
     role: "Personal project · Mobile & Backend",
     status: "Android app · Google Play",
+    releaseState: "live",
     stack: [
       "React Native",
       "Expo",
@@ -213,6 +215,7 @@ export const projects: Project[] = [
       "Government-document search in English and Nepali, with answers that point back to the original PDF page.",
     role: "Academic project · Full-stack",
     status: "Working MVP · Local baseline",
+    releaseState: "development",
     stack: ["Next.js", "Python", "FastAPI", "SQLite", "PDF extraction"],
     image: "/projects/govassist.webp",
     imageAlt: "GovAssist Nepal document-intelligence citizen workspace",
@@ -243,6 +246,7 @@ export const projects: Project[] = [
       "Separate workspaces for teachers, students, guardians, and administrators—connected by the same school records.",
     role: "Personal project · Full-stack",
     status: "Local application · Demonstration data",
+    releaseState: "development",
     stack: ["React", "Express", "SQLite", "Vite"],
     image: "/projects/classora.webp",
     imageAlt:
@@ -274,6 +278,7 @@ export const projects: Project[] = [
       "Route materials, repair objects, and restore a small town. A portrait Android puzzle game, now available on Google Play.",
     role: "Personal project · Game development",
     status: "Live on Google Play",
+    releaseState: "live",
     stack: ["Godot", "GDScript", "Android", "AdMob"],
     theme: "workshop",
     source: "https://github.com/surajguvaju079/pocket-workshop",
@@ -290,6 +295,13 @@ export const projects: Project[] = [
     scope:
       "Personal Android puzzle game, available on Google Play. These screenshots show town progression and decoration in desktop test builds.",
     screenshots: [
+      {
+        src: "/projects/pocket-workshop-gameplay.png",
+        alt: "Pocket Workshop Garden gate puzzle with material routes and processing stations",
+        width: 432,
+        height: 901,
+        kind: "mobile",
+      },
       {
         src: "/projects/pocket-workshop-town.png",
         alt: "Pocket Workshop town progression and repair menu in a desktop test build",
@@ -342,7 +354,8 @@ export const projects: Project[] = [
     summary:
       "Tenant-scoped content administration, publishing workflows, and public content delivery across web and mobile clients.",
     role: "Full-stack project",
-    status: "Web platform + mobile app",
+    status: "Live website · Web + mobile CMS",
+    releaseState: "live",
     stack: [
       "Next.js",
       "React Native",
@@ -365,6 +378,13 @@ export const projects: Project[] = [
     scope:
       "Vinyas is the CMS by Vyomnix, with a web workspace and mobile content administration. Screenshots show a demonstration school workspace.",
     screenshots: [
+      {
+        src: "/projects/vinyas-live.png",
+        alt: "Vinyas live CMS website and publishing platform",
+        width: 1440,
+        height: 1000,
+        kind: "web",
+      },
       {
         src: "/projects/vinyas-web.png",
         alt: "Vinyas web CMS overview with content models, enquiries, and publishing tools",
@@ -397,7 +417,7 @@ export const projects: Project[] = [
     link: "https://vinyas.vyomnix.com",
     linkLabel: "Explore Vinyas",
     imageNote:
-      "Owner-supplied web and mobile screenshots of the same Demo School workspace: overview, content models, and notices.",
+      "Live website capture plus owner-supplied web workspace and mobile screenshots of Demo School: overview, content models, and notices.",
   },
   {
     slug: "smart-bus",
@@ -408,6 +428,7 @@ export const projects: Project[] = [
       "GPS events through Socket.IO and Redis, batched location storage, and an academic Python ETA service.",
     role: "Academic project · Backend & Mobile",
     status: "Academic implementation",
+    releaseState: "academic",
     stack: [
       "Node.js",
       "Socket.IO",
@@ -445,6 +466,13 @@ export const projects: Project[] = [
         height: 872,
         kind: "mobile",
       },
+      {
+        src: "/projects/smart-bus-profile.png",
+        alt: "Smart Bus driver profile and account settings in an Android emulator",
+        width: 398,
+        height: 839,
+        kind: "mobile",
+      },
     ],
     imageNote:
       "Android route and vehicle-tracking screenshots supplied by the project owner.",
@@ -457,7 +485,8 @@ export const projects: Project[] = [
     summary:
       "Mobile marketplace contributions, including messaging, paginated history, reactions, and attachments.",
     role: "React Native Developer Intern · Yojana Solutions",
-    status: "Professional team contribution",
+    status: "Live website · Mobile team contribution",
+    releaseState: "live",
     stack: ["React Native", "TypeScript", "oRPC", "Android"],
     theme: "sajilo",
     link: "https://sajilonirman.com",
@@ -472,6 +501,38 @@ export const projects: Project[] = [
       "Messaging needs to preserve context when a reply points into older history. Pagination and reply navigation have to work together.",
     scope:
       "Internship contribution described in the supplied master CV. Source access belongs to the project organization.",
+    screenshots: [
+      {
+        src: "/projects/sajilo-nirman-live.png",
+        alt: "Sajilo Nirman live construction marketplace website",
+        width: 1440,
+        height: 1000,
+        kind: "web",
+      },
+      {
+        src: "/projects/sajilo-home.png",
+        alt: "Sajilo Nirman mobile marketplace with product search and building material categories",
+        width: 362,
+        height: 793,
+        kind: "mobile",
+      },
+      {
+        src: "/projects/sajilo-product.png",
+        alt: "Sajilo Nirman mobile product detail with seller messaging and quotation actions",
+        width: 366,
+        height: 870,
+        kind: "mobile",
+      },
+      {
+        src: "/projects/sajilo-messages.png",
+        alt: "Sajilo Nirman mobile messaging inbox and product recommendations",
+        width: 515,
+        height: 1101,
+        kind: "mobile",
+      },
+    ],
+    imageNote:
+      "Mobile marketplace, product detail, and messaging screenshots supplied by the project owner. My contribution focused on messaging and API integration.",
   },
   {
     slug: "nipponbashi",
@@ -482,8 +543,9 @@ export const projects: Project[] = [
       "A responsive institute website with course pathways, enquiry flows, and search metadata.",
     role: "Client website · Next.js",
     status: "Shipped website",
+    releaseState: "live",
     stack: ["Next.js", "TypeScript", "CSS", "SEO"],
-    image: "/projects/nipponbashi.webp",
+    image: "/projects/nipponbashi-live.png",
     imageAlt: "NipponBashi Japanese language institute website",
     theme: "nipponbashi",
     source: "https://github.com/surajguvaju079/nipponbashi",
@@ -509,8 +571,9 @@ export const projects: Project[] = [
       "A responsive website that puts the studio’s interior services and project photography first.",
     role: "Client website · Next.js",
     status: "Shipped website",
+    releaseState: "live",
     stack: ["Next.js", "TypeScript", "Responsive UI", "SEO"],
-    image: "/projects/standard-interior.webp",
+    image: "/projects/standard-interior-live.png",
     imageAlt: "Standard Interior website showcasing its interior design work",
     theme: "interior",
     source: "https://github.com/surajguvaju079/standard-interior",
@@ -535,6 +598,7 @@ export const projects: Project[] = [
       "A Next.js website for education services and destinations, with responsive layouts and SEO metadata.",
     role: "Client website · Next.js",
     status: "Shipped website",
+    releaseState: "live",
     stack: ["Next.js", "React", "Responsive UI", "SEO"],
     theme: "trailmaker",
     source: "https://github.com/surajguvaju079/trailmaker-consultancy",
@@ -551,15 +615,14 @@ export const projects: Project[] = [
       "Client website described in the supplied master CV and local repository.",
     screenshots: [
       {
-        src: "/projects/trailmaker-web.png",
-        alt: "Trailmaker Consultancy website presenting study abroad guidance and the student journey",
-        width: 1888,
-        height: 904,
+        src: "/projects/trailmaker-live.png",
+        alt: "Trailmaker Consultancy live education consultancy website",
+        width: 1440,
+        height: 1000,
         kind: "web",
       },
     ],
-    imageNote:
-      "Trailmaker Consultancy website screenshot supplied by the project owner.",
+    imageNote: "Fresh capture of the deployed Trailmaker Consultancy website.",
   },
   {
     slug: "vehicle-data-mining",
@@ -570,6 +633,7 @@ export const projects: Project[] = [
       "Regression, classification, clustering, and association analysis on a reproducible 50,000-listing sample.",
     role: "Academic project · Python",
     status: "Academic study",
+    releaseState: "academic",
     stack: ["Python", "pandas", "scikit-learn", "Jupyter"],
     theme: "data",
     source: "https://github.com/surajguvaju079/data-mining-used-vehicle",
@@ -586,6 +650,13 @@ export const projects: Project[] = [
       "Academic analysis. No production prediction service or commercial accuracy claim is implied.",
   },
 ];
+
+// Deployed work comes first in every discipline filter and in case-study navigation.
+const isDeployed = (project: Project) =>
+  project.releaseState === "live" || project.releaseState === "deployed";
+export const projects: Project[] = [...projectCatalog].sort(
+  (a, b) => Number(isDeployed(b)) - Number(isDeployed(a))
+);
 
 export const experiments = [
   ["Tiny Factory", "Godot factory-building game", "tiny-factory"],

@@ -159,6 +159,89 @@
       "source": "Owner-supplied screenshot, 2026-12-23",
       "kind": "App or test-build capture",
       "notes": "Team Bhariya mobile load details with pickup, destination, and freight actions"
+    },
+    {
+      "asset": "trailmaker-live.png",
+      "source": "https://www.trailmakerchadanichowk.com.np",
+      "kind": "Fresh desktop browser capture",
+      "capturedAt": "2026-12-23",
+      "status": 200,
+      "notes": "Trailmaker Consultancy live education consultancy website"
+    },
+    {
+      "asset": "nipponbashi-live.png",
+      "source": "https://nipponbashi.com.np",
+      "kind": "Fresh desktop browser capture",
+      "capturedAt": "2026-12-23",
+      "status": 200,
+      "notes": "NipponBashi live Japanese language institute website"
+    },
+    {
+      "asset": "standard-interior-live.png",
+      "source": "https://standardinterior.com.np",
+      "kind": "Fresh desktop browser capture",
+      "capturedAt": "2026-12-23",
+      "status": 200,
+      "notes": "Standard Interior live interior design website"
+    },
+    {
+      "asset": "gadibazar-live.png",
+      "source": "https://gadibazar.vyomnix.com",
+      "kind": "Fresh desktop browser capture",
+      "capturedAt": "2026-12-23",
+      "status": 200,
+      "notes": "GadiBazar deployed vehicle marketplace website"
+    },
+    {
+      "asset": "vinyas-live.png",
+      "source": "https://vinyas.vyomnix.com",
+      "kind": "Fresh desktop browser capture",
+      "capturedAt": "2026-12-23",
+      "status": 200,
+      "notes": "Vinyas live CMS website and publishing platform"
+    },
+    {
+      "asset": "bhariya-live.png",
+      "source": "https://www.teambhariya.com",
+      "kind": "Fresh desktop browser capture",
+      "capturedAt": "2026-12-23",
+      "status": 200,
+      "notes": "Team Bhariya live logistics website"
+    },
+    {
+      "asset": "sajilo-nirman-live.png",
+      "source": "https://sajilonirman.com",
+      "kind": "Fresh desktop browser capture",
+      "capturedAt": "2026-12-23",
+      "status": 200,
+      "notes": "Sajilo Nirman live construction marketplace website"
+    },
+    {
+      "asset": "pocket-workshop-gameplay.png",
+      "source": "Owner-supplied screenshot",
+      "kind": "Gameplay capture",
+      "notes": "Placed first in the Pocket Workshop gallery."
+    },
+    {
+      "asset": "smart-bus-profile.png",
+      "source": "Owner-supplied screenshot",
+      "kind": "Android emulator capture",
+      "notes": "Smart Bus driver profile, not a Bhariya screen."
+    },
+    {
+      "asset": "sajilo-home.png",
+      "source": "Owner-supplied screenshot",
+      "kind": "Mobile app capture"
+    },
+    {
+      "asset": "sajilo-product.png",
+      "source": "Owner-supplied screenshot",
+      "kind": "Mobile app capture"
+    },
+    {
+      "asset": "sajilo-messages.png",
+      "source": "Owner-supplied screenshot",
+      "kind": "Mobile app capture"
     }
   ],
   "repositoryReview": {
@@ -213,5 +296,6 @@
     },
     "scope": "Smart Bus and Team Bhariya appear in the personal portfolio only, not the Vyomnix company showcase.",
     "image13": "Bhariya freight dashboard grouped with Team Bhariya, based on its visible label and load content."
-  }
+  },
+  "displayOrder": "Live and deployed work first, followed by local applications, academic projects, and experiments. All projects are visible by default."
 }
