@@ -76,9 +76,10 @@ export default async function WorkPage({
                 : {})}
             >
               <Globe size={17} />{" "}
-              {project.link.startsWith("http")
-                ? "Visit website"
-                : "Explore the app"}
+              {project.linkLabel ??
+                (project.link.startsWith("http")
+                  ? "Visit website"
+                  : "Explore the app")}
             </a>
           )}
         </div>

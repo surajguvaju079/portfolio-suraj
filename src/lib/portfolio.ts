@@ -1,3 +1,5 @@
+import type { ProjectScreenshot } from "@/components/ProjectGallery";
+
 export const profile = {
   name: "Suraj Guvaju",
   role: "Full-Stack Software Engineer",
@@ -27,6 +29,8 @@ export type Project = {
   role: string;
   status: string;
   stack: string[];
+  screenshots?: ProjectScreenshot[];
+  linkLabel?: string;
   image?: string;
   secondaryImage?: string;
   imageAlt?: string;
@@ -53,10 +57,6 @@ export const projects: Project[] = [
     role: "Project Lead / Full-Stack Engineer",
     status: "Professional work · Live platform",
     stack: ["React Native", "Expo", "Next.js", "Express", "MongoDB"],
-    image: "/projects/bhariya.webp",
-    imageAlt: "Team Bhariya public logistics website",
-    imageNote:
-      "Public website. Customer and operational records are not shown.",
     theme: "bhariya",
     context:
       "A logistics product connects customers, transport operators, vehicle owners, and drivers. The engineering work spans an Expo mobile app, a Next.js web workspace, and an Express API backed by MongoDB.",
@@ -70,6 +70,39 @@ export const projects: Project[] = [
       "Delivery work has to account for the whole journey: a notification must open the right screen, the screen must show the current order, and the server must enforce the permitted status change.",
     scope:
       "Professional team contribution. This case study describes my engineering responsibilities; it does not claim sole ownership of the platform or its design.",
+    screenshots: [
+      {
+        src: "/projects/bhariya-web.png",
+        alt: "Team Bhariya public logistics website",
+        width: 1882,
+        height: 949,
+        kind: "web",
+      },
+      {
+        src: "/projects/bhariya-wallet.png",
+        alt: "Team Bhariya mobile wallet with balances hidden",
+        width: 343,
+        height: 744,
+        kind: "mobile",
+      },
+      {
+        src: "/projects/bhariya-loads.png",
+        alt: "Team Bhariya mobile load details with pickup, destination, and freight actions",
+        width: 343,
+        height: 747,
+        kind: "mobile",
+      },
+      {
+        src: "/projects/bhariya-dashboard.png",
+        alt: "Team Bhariya emulator freight dashboard with available loads",
+        width: 472,
+        height: 1123,
+        kind: "mobile",
+      },
+    ],
+    link: "https://www.teambhariya.com",
+    imageNote:
+      "Website and mobile screenshots supplied by the project owner. Wallet balances are hidden. The freight dashboard is an emulator capture.",
   },
   {
     slug: "gadibazar",
@@ -107,6 +140,7 @@ export const projects: Project[] = [
       "The vehicle record is shared across review, sale, exchange, and transaction workflows. Ownership and verification are enforced in the API rather than inferred from what the interface displays.",
     scope:
       "The deployed environment uses staging-named infrastructure. Transaction tracking records agreements and payment status; online payment collection and government ownership transfer are separate processes.",
+    link: "https://gadibazar.vyomnix.com",
   },
   {
     slug: "ghosttag",
@@ -117,7 +151,7 @@ export const projects: Project[] = [
     summary:
       "A mobile-first social app built around temporary rooms, short conversations, and a deliberately small public identity.",
     role: "Personal project · Mobile & Backend",
-    status: "In development",
+    status: "Android app · Google Play",
     stack: [
       "React Native",
       "Expo",
@@ -127,14 +161,9 @@ export const projects: Project[] = [
       "Redis",
       "Socket.IO",
     ],
-    image: "/projects/ghosttag.webp",
-    imageAlt:
-      "GhostTag browser interface preview showing room creation and joining",
-    imageNote:
-      "Repository browser preview of the room interface; not an Android store screenshot.",
     theme: "ghosttag",
     source: "https://github.com/surajguvaju079/ghosttag",
-    link: "/ghosttag",
+    link: "https://play.google.com/store/apps/details?id=com.ghosttag&hl=en-US",
     context:
       "GhostTag explores temporary social interaction without a permanent public profile or follower graph. The repository contains an Expo client, a NestJS API, and shared TypeScript contracts.",
     contributions: [
@@ -146,7 +175,33 @@ export const projects: Project[] = [
     decision:
       "Room expiration is based on persisted timestamps and background processing. A temporary conversation still needs server-side membership checks, reporting, and clear retention rules.",
     scope:
-      "Personal project in development. Public social access is gated while release readiness is completed. The displayed image is an existing repository browser preview.",
+      "Personal mobile app. The Android screenshots show room joining, current rooms, and a conversation.",
+    screenshots: [
+      {
+        src: "/projects/ghosttag-join.jpeg",
+        alt: "GhostTag mobile join-room screen",
+        width: 738,
+        height: 1600,
+        kind: "mobile",
+      },
+      {
+        src: "/projects/ghosttag-rooms.jpeg",
+        alt: "GhostTag mobile list of current rooms and sharing controls",
+        width: 738,
+        height: 1600,
+        kind: "mobile",
+      },
+      {
+        src: "/projects/ghosttag-chat.jpeg",
+        alt: "GhostTag mobile room conversation and message composer",
+        width: 720,
+        height: 1600,
+        kind: "mobile",
+      },
+    ],
+    linkLabel: "View on Google Play",
+    imageNote:
+      "Android app screenshots supplied by the project owner: joining a room, room list, and chat.",
   },
   {
     slug: "govassist",
@@ -216,16 +271,10 @@ export const projects: Project[] = [
     disciplines: ["Mobile", "Experiments"],
     featured: true,
     summary:
-      "Route materials, repair objects, and restore a small town. A portrait puzzle game with a 300-stage campaign.",
+      "Route materials, repair objects, and restore a small town. A portrait Android puzzle game, now available on Google Play.",
     role: "Personal project · Game development",
-    status: "Android project · Release preparation",
+    status: "Live on Google Play",
     stack: ["Godot", "GDScript", "Android", "AdMob"],
-    image: "/projects/pocket-town.webp",
-    secondaryImage: "/projects/pocket-puzzle.webp",
-    imageAlt:
-      "Pocket Workshop town progression and routing puzzle gameplay captures",
-    imageNote:
-      "Actual gameplay captures from the repository’s test builds. These captures predate the latest campaign expansion.",
     theme: "workshop",
     source: "https://github.com/surajguvaju079/pocket-workshop",
     context:
@@ -239,7 +288,27 @@ export const projects: Project[] = [
     decision:
       "Hints cost earned coins or completed-ad credits. An unavailable or cancelled ad grants nothing, and earning a credit does not automatically spend it.",
     scope:
-      "Personal Android game project. Automated route validation does not replace human playtesting or establish store availability.",
+      "Personal Android puzzle game, available on Google Play. These screenshots show town progression and decoration in desktop test builds.",
+    screenshots: [
+      {
+        src: "/projects/pocket-workshop-town.png",
+        alt: "Pocket Workshop town progression and repair menu in a desktop test build",
+        width: 510,
+        height: 1015,
+        kind: "mobile",
+      },
+      {
+        src: "/projects/pocket-workshop-decorate.png",
+        alt: "Pocket Workshop town decoration collection in a desktop test build",
+        width: 511,
+        height: 1020,
+        kind: "mobile",
+      },
+    ],
+    link: "https://play.google.com/store/apps/details?id=com.pocketworkshop.game",
+    linkLabel: "Get it on Google Play",
+    imageNote:
+      "Town progression and decoration screenshots supplied by the owner from desktop test builds. Pocket Workshop is now live on Google Play.",
   },
   {
     slug: "lenden-pos",
@@ -267,13 +336,13 @@ export const projects: Project[] = [
   },
   {
     slug: "vyomnix-cms",
-    name: "Vyomnix CMS",
+    name: "Vinyas (Vyomnix CMS)",
     category: "Multi-tenant content platform",
     disciplines: ["Full-stack", "Mobile", "Backend & DevOps"],
     summary:
       "Tenant-scoped content administration, publishing workflows, and public content delivery across web and mobile clients.",
     role: "Full-stack project",
-    status: "In development",
+    status: "Web platform + mobile app",
     stack: [
       "Next.js",
       "React Native",
@@ -294,7 +363,41 @@ export const projects: Project[] = [
     decision:
       "Content metadata and uploaded media must be recoverable together. A database-only backup cannot restore the files referenced by the content records.",
     scope:
-      "Repository implementation in development. An included ECS workflow is a configuration template, not evidence of an operating ECS deployment.",
+      "Vinyas is the CMS by Vyomnix, with a web workspace and mobile content administration. Screenshots show a demonstration school workspace.",
+    screenshots: [
+      {
+        src: "/projects/vinyas-web.png",
+        alt: "Vinyas web CMS overview with content models, enquiries, and publishing tools",
+        width: 1887,
+        height: 948,
+        kind: "web",
+      },
+      {
+        src: "/projects/vinyas-home.png",
+        alt: "Vinyas mobile home with website preview, content statistics, and quick actions",
+        width: 343,
+        height: 720,
+        kind: "mobile",
+      },
+      {
+        src: "/projects/vinyas-content.png",
+        alt: "Vinyas mobile content studio listing website content models",
+        width: 343,
+        height: 718,
+        kind: "mobile",
+      },
+      {
+        src: "/projects/vinyas-notices.png",
+        alt: "Vinyas mobile notices with draft and published announcements",
+        width: 340,
+        height: 715,
+        kind: "mobile",
+      },
+    ],
+    link: "https://vinyas.vyomnix.com",
+    linkLabel: "Explore Vinyas",
+    imageNote:
+      "Owner-supplied web and mobile screenshots of the same Demo School workspace: overview, content models, and notices.",
   },
   {
     slug: "smart-bus",
@@ -327,6 +430,24 @@ export const projects: Project[] = [
       "The socket transport does not write every location directly to the database. A stream and worker separate ingestion, persistence, and passenger updates.",
     scope:
       "Academic project, including the ETA model. No commercial ML performance or production scale is claimed.",
+    screenshots: [
+      {
+        src: "/projects/smart-bus-route.png",
+        alt: "Smart Bus Android emulator showing a Kathmandu bus route and stops",
+        width: 395,
+        height: 939,
+        kind: "mobile",
+      },
+      {
+        src: "/projects/smart-bus-tracking.png",
+        alt: "Smart Bus mobile map with vehicle speed, next stop, and estimated arrival times",
+        width: 391,
+        height: 872,
+        kind: "mobile",
+      },
+    ],
+    imageNote:
+      "Android route and vehicle-tracking screenshots supplied by the project owner.",
   },
   {
     slug: "sajilo-nirman",
@@ -417,7 +538,7 @@ export const projects: Project[] = [
     stack: ["Next.js", "React", "Responsive UI", "SEO"],
     theme: "trailmaker",
     source: "https://github.com/surajguvaju079/trailmaker-consultancy",
-    link: "https://trailmakerchadanichowk.com.np",
+    link: "https://www.trailmakerchadanichowk.com.np",
     context:
       "A consultancy website organizing services and study destinations for prospective students.",
     contributions: [
@@ -428,6 +549,17 @@ export const projects: Project[] = [
       "Organizing information by service and destination helps visitors arrive at a relevant enquiry without reading every page.",
     scope:
       "Client website described in the supplied master CV and local repository.",
+    screenshots: [
+      {
+        src: "/projects/trailmaker-web.png",
+        alt: "Trailmaker Consultancy website presenting study abroad guidance and the student journey",
+        width: 1888,
+        height: 904,
+        kind: "web",
+      },
+    ],
+    imageNote:
+      "Trailmaker Consultancy website screenshot supplied by the project owner.",
   },
   {
     slug: "vehicle-data-mining",

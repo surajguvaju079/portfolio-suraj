@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-12-09",
+  "reviewed": "2026-12-23",
   "identityAndCareer": {
     "source": "User-supplied Suraj_Guvaju_Master_Resume_Impact_2026.pdf",
     "notes": "Education, contact details, employment dates, titles, POS work, teaching, and professional contributions follow this document. Dated traffic and notification estimates were omitted. The reference PDF is not copied into the public website."
@@ -63,6 +63,102 @@
       "source": "https://standardinterior.com.np",
       "kind": "Public website browser capture",
       "owner": "Standard Interior"
+    },
+    {
+      "asset": "vinyas-web.png",
+      "source": "Owner-supplied screenshot, 2026-12-23",
+      "kind": "Web workspace capture",
+      "notes": "Vinyas web CMS overview with content models, enquiries, and publishing tools"
+    },
+    {
+      "asset": "vinyas-home.png",
+      "source": "Owner-supplied screenshot, 2026-12-23",
+      "kind": "App or test-build capture",
+      "notes": "Vinyas mobile home with website preview, content statistics, and quick actions"
+    },
+    {
+      "asset": "vinyas-content.png",
+      "source": "Owner-supplied screenshot, 2026-12-23",
+      "kind": "App or test-build capture",
+      "notes": "Vinyas mobile content studio listing website content models"
+    },
+    {
+      "asset": "vinyas-notices.png",
+      "source": "Owner-supplied screenshot, 2026-12-23",
+      "kind": "App or test-build capture",
+      "notes": "Vinyas mobile notices with draft and published announcements"
+    },
+    {
+      "asset": "trailmaker-web.png",
+      "source": "Owner-supplied screenshot, 2026-12-23",
+      "kind": "Web workspace capture",
+      "notes": "Trailmaker Consultancy website presenting study abroad guidance and the student journey"
+    },
+    {
+      "asset": "ghosttag-join.jpeg",
+      "source": "Owner-supplied screenshot, 2026-12-23",
+      "kind": "App or test-build capture",
+      "notes": "GhostTag mobile join-room screen"
+    },
+    {
+      "asset": "ghosttag-rooms.jpeg",
+      "source": "Owner-supplied screenshot, 2026-12-23",
+      "kind": "App or test-build capture",
+      "notes": "GhostTag mobile list of current rooms and sharing controls"
+    },
+    {
+      "asset": "ghosttag-chat.jpeg",
+      "source": "Owner-supplied screenshot, 2026-12-23",
+      "kind": "App or test-build capture",
+      "notes": "GhostTag mobile room conversation and message composer"
+    },
+    {
+      "asset": "pocket-workshop-town.png",
+      "source": "Owner-supplied screenshot, 2026-12-23",
+      "kind": "App or test-build capture",
+      "notes": "Pocket Workshop town progression and repair menu in a desktop test build"
+    },
+    {
+      "asset": "pocket-workshop-decorate.png",
+      "source": "Owner-supplied screenshot, 2026-12-23",
+      "kind": "App or test-build capture",
+      "notes": "Pocket Workshop town decoration collection in a desktop test build"
+    },
+    {
+      "asset": "smart-bus-route.png",
+      "source": "Owner-supplied screenshot, 2026-12-23",
+      "kind": "App or test-build capture",
+      "notes": "Smart Bus Android emulator showing a Kathmandu bus route and stops"
+    },
+    {
+      "asset": "smart-bus-tracking.png",
+      "source": "Owner-supplied screenshot, 2026-12-23",
+      "kind": "App or test-build capture",
+      "notes": "Smart Bus mobile map with vehicle speed, next stop, and estimated arrival times"
+    },
+    {
+      "asset": "bhariya-dashboard.png",
+      "source": "Owner-supplied screenshot, 2026-12-23",
+      "kind": "App or test-build capture",
+      "notes": "Team Bhariya emulator freight dashboard with available loads"
+    },
+    {
+      "asset": "bhariya-web.png",
+      "source": "Owner-supplied screenshot, 2026-12-23",
+      "kind": "Web workspace capture",
+      "notes": "Team Bhariya public logistics website"
+    },
+    {
+      "asset": "bhariya-wallet.png",
+      "source": "Owner-supplied screenshot, 2026-12-23",
+      "kind": "App or test-build capture",
+      "notes": "Team Bhariya mobile wallet with balances hidden"
+    },
+    {
+      "asset": "bhariya-loads.png",
+      "source": "Owner-supplied screenshot, 2026-12-23",
+      "kind": "App or test-build capture",
+      "notes": "Team Bhariya mobile load details with pickup, destination, and freight actions"
     }
   ],
   "repositoryReview": {
@@ -109,5 +205,13 @@
     "family": "Plus Jakarta Sans",
     "delivery": "Self-hosted",
     "license": "src/app/fonts/OFL.txt (font); src/app/fonts/LICENSE (Expo package)"
+  },
+  "releaseUpdates": {
+    "pocketWorkshop": {
+      "status": "Live on Google Play, confirmed by owner",
+      "url": "https://play.google.com/store/apps/details?id=com.pocketworkshop.game"
+    },
+    "scope": "Smart Bus and Team Bhariya appear in the personal portfolio only, not the Vyomnix company showcase.",
+    "image13": "Bhariya freight dashboard grouped with Team Bhariya, based on its visible label and load content."
   }
 }
