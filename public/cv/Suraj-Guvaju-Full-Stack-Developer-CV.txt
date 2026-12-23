@@ -2,129 +2,119 @@ SURAJ GUVAJU
 
 Full-Stack Developer
 
-Kathmandu, Nepal · +977 9841951005 · surajguvaju0@gmail.com
+Kathmandu, Nepal  |  +977 9841951005  |  surajguvaju0@gmail.com
 
-surajguvaju.com.np · github.com/surajguvaju079 · linkedin.com/in/surajguvaju
+https://surajguvaju.com.np | https://github.com/surajguvaju079 | https://www.linkedin.com/in/surajguvaju
 
-PROFESSIONAL SUMMARY
+https://play.google.com/store/apps/developer?id=Suraj+Guvaju
 
-Full-stack software engineer and project lead delivering logistics, marketplace, restaurant POS, and mobile products. Works across React/Next.js, React Native/Expo, Node.js, relational and document databases, and Docker-based infrastructure. Experienced with offline-first synchronization, real-time workflows, native Android integrations, code review, and mentoring.
+Professional summary
 
-TECHNICAL SKILLS
+Full-stack software engineer with project leadership experience across logistics, vehicle marketplaces, restaurant POS, and mobile products. Builds React/Next.js interfaces, React Native/Expo apps, Node.js APIs, and database workflows. Hands-on with offline synchronization, real-time systems, native Android integrations, AWS deployment, code review, and mentoring.
 
-Languages:TypeScript, JavaScript, Python, Kotlin, SQL
+Technical skills
 
-Web & mobile:React, Next.js, React Native, Expo, Expo Router, Tailwind CSS, EAS Build/Update
+Languages: TypeScript, JavaScript, Python, Kotlin, SQL
 
-Backend & data:Node.js, Express, NestJS, REST, Socket.IO, PostgreSQL, Prisma, MongoDB, Redis, SQLite
+Web & mobile: React, Next.js, Tailwind CSS, React Native, Expo, Expo Router
 
-Cloud & delivery:AWS EC2, Docker Compose, Nginx, GitHub Actions, IAM/OIDC, S3-compatible storage, Linux
+Backend & data: Node.js, Express, NestJS, REST, GraphQL, Socket.IO, oRPC, PostgreSQL, Prisma, MongoDB, Redis, SQLite
 
-PROFESSIONAL EXPERIENCE
+Delivery & tools: AWS EC2, S3-compatible storage, Docker Compose, Nginx, GitHub Actions, IAM/OIDC, Linux, Git, EAS Build/Update
 
-Team Bhariya
+Professional experience
 
-2026–Present
+Team Bhariya  |  2026–Present
 
- Full-Stack Engineer
+Full-Stack Engineer
 
-Lead engineering contributions across a React Native/Expo app, Node.js/Express APIs, MongoDB, and Next.js administration for a live logistics platform.
+• Contribute across React Native/Expo mobile, Express APIs, MongoDB, and Next.js administration for a live logistics platform.
 
-Delivered order-status controls, invoices, promotions, and administrative features; improved backend queries and operational workflows.
+• Delivered order-status controls, invoice generation and storage, promotions, and administrative features; improved backend queries and operational workflows.
 
-Implemented Android App Links, OTP/password-reset navigation, version enforcement, and EAS release workflows; worked on notification reliability.
+• Implemented Android App Links, OTP/password-reset navigation, version enforcement, and EAS releases; worked on push-notification reliability.
 
-Geek Tech Solutions
-
-2025–2026
+Geek Tech Solutions  |  2025–2026
 
 Project Lead / Full-Stack Engineer
 
-Built Lenden POS workflows with offline-first synchronization, cursor/delta updates, queued operations, and real-time ordering.
+• Built Lenden POS workflows with offline-first coordination, cursor/delta synchronization, queued operations, and real-time restaurant ordering.
 
-Developed Kotlin thermal-printer/barcode integrations, interactive floor/table layouts, and QR ordering experiences.
+• Developed Kotlin thermal-printer and barcode integrations, interactive floor/table layouts, and QR ordering experiences.
 
-Mentored interns, reviewed code, contributed to technical interviews, and coordinated product delivery.
+• Mentored interns, reviewed code, participated in technical interviews, and coordinated product delivery.
 
-Geek Tech Solutions
-
-2025
+Geek Tech Solutions  |  2025
 
 Apprentice Full-Stack Engineer
 
-Developed frontend and full-stack restaurant-software features, progressing into synchronization, hardware, and operational responsibilities.
+• Developed frontend and full-stack restaurant-software features, progressing into synchronization, hardware integration, and operational responsibilities.
 
-Yojana Solutions
-
-2024–2025
+Yojana Solutions  |  2024–2025
 
 React Native Developer Intern
 
-Contributed messaging, paginated history, reply navigation, reactions, and attachments to Sajilo Nirman; integrated typed oRPC APIs and supported Android builds.
+• Contributed paginated messaging, reply navigation, reactions, and attachments to the Sajilo Nirman React Native app; integrated typed oRPC APIs and supported Android builds.
 
-Suraj Guvaju
-Full-Stack Developer
 
-SELECTED ENGINEERING PROJECTS
+
+
+Suraj Guvaju  |  Full-Stack Developer
+
+Selected engineering projects
 
 GadiBazar — Vehicle Marketplace
 
 Express · Prisma · PostgreSQL · AWS EC2 · Docker
 
-Built vehicle listings, account verification, approval, auction, enquiry, and transaction-administration workflows.
+Built listings, verification, approvals, auctions, enquiries, and transaction-administration workflows. Deployed Docker Compose, Nginx, PostgreSQL, and MinIO with GitHub Actions and IAM/OIDC; added request logging and backup tooling. Deployed infrastructure is staging-named.
 
-Deployed an EC2 Ubuntu stack with Docker Compose, Nginx, PostgreSQL, and MinIO; implemented GitHub Actions deployment using AWS IAM/OIDC, request logging, and backup tooling. The deployed infrastructure is staging-named.
+Vinyas — Multi-Tenant CMS
 
-surajguvaju.com.np
+Next.js · React Native · Express · MongoDB · GraphQL
 
-GovAssist Nepal — Document Intelligence
+Developed tenant-scoped content, media, web/mobile administration, publishing workflows, and public GraphQL delivery. Added health checks, request IDs, integration checks, and a backup/restore rehearsal in CI.
 
-Next.js · Python · FastAPI · SQLite
+Smart Bus — Tracking & ETA
 
-Built English/Nepali citizen workflows, authenticated document administration, PDF indexing, and answers with original passages and page references.
+React Native · Node.js · Socket.IO · Redis · PostgreSQL · Python
 
-The academic MVP runs an explicitly labelled lexical/extractive baseline; optional local model integrations are separate adapters.
+Built live tracking, Redis event processing, batched location writes, and passenger updates. Integrated a Python/FastAPI Random Forest ETA service as an academic implementation.
 
-github.com/surajguvaju079/gov-assist-frontend
+Live projects & app links
 
-Client Websites — NipponBashi, Standard Interior & Trailmaker
+Team Bhariya — https://www.teambhariya.com
 
-Next.js · React · TypeScript · Responsive UI · SEO
+GadiBazar — https://gadibazar.vyomnix.com
 
-Shipped responsive websites for a language institute, an interior design studio, and an education consultancy, including service content, navigation, enquiry interactions, and search metadata.
+Vinyas (Vyomnix CMS) — https://vinyas.vyomnix.com
 
-surajguvaju.com.np/#projects
+Sajilo Nirman — https://sajilonirman.com
 
-TEACHING & COORDINATION
+NipponBashi — https://www.nipponbashi.com.np
 
-Access Academy
+Standard Interior — https://standardinterior.com.np
 
-2022–2024
+Trailmaker Consultancy — https://www.trailmakerchadanichowk.com.np
 
-Computer Science Tutor & Coordinator
+GhostTag — Google Play — https://play.google.com/store/apps/details?id=com.ghosttag&hl=en-US
 
-Teach computer science and programming, coordinate educational activities, and contribute to website and digital operations.
+Pocket Workshop — Google Play — https://play.google.com/store/apps/details?id=com.pocketworkshop.game
 
-EDUCATION
+GovAssist Nepal — https://gov-assist-frontend.vercel.app
 
-B.E., Computer Engineering
+GovAssist is a deployed academic frontend demo; backend/model availability has not been verified. Sajilo Nirman links to the product website; my contribution was to the mobile app.
 
-2023–2027 (expected)
+Teaching & coordination
 
-Kathford International College of Engineering & Management, Tribhuvan University
+Computer Science Tutor & Coordinator | Access Academy | 2022–2024
 
-+2 Science
+Taught computer science and programming, coordinated educational activities, and supported website and digital operations.
 
-GPA: 3.7/4.0
+Education
 
-Bridgewater International College
+B.E., Computer Engineering: Kathford International College of Engineering & Management, Tribhuvan University | 2023–2027 (expected)
 
-SEE
++2 Science: Bridgewater International College | GPA: 3.7/4.0
 
-GPA: 4.0/4.0
-
-Oxford Practical English School
-
-ADDITIONAL WORK
-
-Academic data-mining study covering regression, classification, clustering, and association analysis on a reproducible 50,000-record used-vehicle sample. Additional project details and repositories are available at surajguvaju.com.np.
+SEE: Oxford Practical English School | GPA: 4.0/4.0

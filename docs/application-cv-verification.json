@@ -1,0 +1,123 @@
+{
+  "reviewed": "2026-12-23",
+  "sources": [
+    {
+      "source": "C:\\Users\\lenovo\\Downloads\\Suraj_Guvaju_Master_Resume_Impact_2026.pdf",
+      "use": "Contact, education, experience, and engineering contributions; read from mounted Windows Downloads"
+    },
+    {
+      "source": "git commit d8452ffc7ecfb37f696513d679d22fae82e0ca40",
+      "use": "Newer owner corrections: Team Bhariya title Full-Stack Engineer; Access Academy 2022–2024"
+    },
+    {
+      "source": "src/lib/portfolio.ts and docs/portfolio-sources.json",
+      "use": "Latest project descriptions, release states, deployed URLs and contribution scope"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/surajguvaju079/surajguvaju079/main/README.md",
+      "use": "Current public engineering profile"
+    },
+    {
+      "source": "https://api.github.com/users/surajguvaju079/repos?sort=updated&per_page=100",
+      "use": "Current public repository metadata and deployment URLs"
+    },
+    {
+      "source": "https://play.google.com/store/apps/developer?id=Suraj+Guvaju",
+      "use": "Owner-provided developer profile; confirmed GhostTag and Pocket Workshop listings"
+    }
+  ],
+  "scope_notes": [
+    "GovAssist URL is a deployed academic frontend; backend/model functionality was not claimed.",
+    "Standard Interior Vercel preview alias was checked and deduplicated in favor of its custom domain.",
+    "HTTP 200 verifies URL reachability, not complete authenticated product functionality.",
+    "Historical July 2026 traffic and notification estimates were omitted.",
+    "DOCX files are editable, contain actual hyperlink relationships, and use a deliberate page break. PDF pagination and visual layout were verified; Word pagination can vary by installed fonts and processor."
+  ],
+  "url_checks": [
+    {
+      "url": "https://surajguvaju.com.np",
+      "status": 200,
+      "final_url": "https://surajguvaju.com.np/"
+    },
+    {
+      "url": "https://www.teambhariya.com",
+      "status": 200,
+      "final_url": "https://www.teambhariya.com/"
+    },
+    {
+      "url": "https://gadibazar.vyomnix.com",
+      "status": 200,
+      "final_url": "https://gadibazar.vyomnix.com/"
+    },
+    {
+      "url": "https://vinyas.vyomnix.com",
+      "status": 200,
+      "final_url": "https://vinyas.vyomnix.com/"
+    },
+    {
+      "url": "https://sajilonirman.com",
+      "status": 200,
+      "final_url": "https://sajilonirman.com/"
+    },
+    {
+      "url": "https://nipponbashi.com.np",
+      "status": 200,
+      "final_url": "https://www.nipponbashi.com.np/"
+    },
+    {
+      "url": "https://standardinterior.com.np",
+      "status": 200,
+      "final_url": "https://standardinterior.com.np/"
+    },
+    {
+      "url": "https://www.trailmakerchadanichowk.com.np",
+      "status": 200,
+      "final_url": "https://www.trailmakerchadanichowk.com.np/"
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=com.ghosttag&hl=en-US",
+      "status": 200,
+      "final_url": "https://play.google.com/store/apps/details?id=com.ghosttag&hl=en-US"
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=com.pocketworkshop.game",
+      "status": 200,
+      "final_url": "https://play.google.com/store/apps/details?id=com.pocketworkshop.game"
+    },
+    {
+      "url": "https://gov-assist-frontend.vercel.app",
+      "status": 200,
+      "final_url": "https://gov-assist-frontend.vercel.app/"
+    },
+    {
+      "url": "https://landing-page-nine-zeta-30.vercel.app",
+      "status": 200,
+      "final_url": "https://landing-page-nine-zeta-30.vercel.app/"
+    },
+    {
+      "url": "https://play.google.com/store/apps/developer?id=Suraj+Guvaju",
+      "status": 200,
+      "final_url": "https://play.google.com/store/apps/developer?id=Suraj+Guvaju"
+    }
+  ],
+  "document_checks": [
+    {
+      "pdf": "public/cv/Suraj-Guvaju-Full-Stack-Developer-CV.pdf",
+      "docx": "public/cv/Suraj-Guvaju-Full-Stack-Developer-CV.docx",
+      "pages": 2,
+      "verified_hyperlinks": 14,
+      "word_hyperlinks": 14,
+      "selectable_text": true,
+      "visual_review": "Both pages reviewed; text within page boundaries"
+    },
+    {
+      "pdf": "public/cv/Suraj-Guvaju-App-Developer-CV.pdf",
+      "docx": "public/cv/Suraj-Guvaju-App-Developer-CV.docx",
+      "pages": 2,
+      "verified_hyperlinks": 14,
+      "word_hyperlinks": 14,
+      "selectable_text": true,
+      "visual_review": "Both pages reviewed; text within page boundaries"
+    }
+  ]
+}

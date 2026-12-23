@@ -1,0 +1,244 @@
+{
+  "updated": "2026-12-23",
+  "profile": {
+    "name": "Suraj Guvaju",
+    "location": "Kathmandu, Nepal",
+    "phone": "+977 9841951005",
+    "email": "surajguvaju0@gmail.com",
+    "website": "https://surajguvaju.com.np",
+    "github": "https://github.com/surajguvaju079",
+    "linkedin": "https://www.linkedin.com/in/surajguvaju",
+    "play": "https://play.google.com/store/apps/developer?id=Suraj+Guvaju"
+  },
+  "live_projects": [
+    {
+      "name": "Team Bhariya",
+      "kind": "Logistics platform",
+      "url": "https://www.teambhariya.com"
+    },
+    {
+      "name": "GadiBazar",
+      "kind": "Vehicle marketplace; deployed environment",
+      "url": "https://gadibazar.vyomnix.com"
+    },
+    {
+      "name": "Vinyas (Vyomnix CMS)",
+      "kind": "Web and mobile content platform",
+      "url": "https://vinyas.vyomnix.com"
+    },
+    {
+      "name": "Sajilo Nirman",
+      "kind": "Construction marketplace; mobile internship contribution",
+      "url": "https://sajilonirman.com"
+    },
+    {
+      "name": "NipponBashi",
+      "kind": "Japanese language institute website",
+      "url": "https://www.nipponbashi.com.np"
+    },
+    {
+      "name": "Standard Interior",
+      "kind": "Interior design website",
+      "url": "https://standardinterior.com.np"
+    },
+    {
+      "name": "Trailmaker Consultancy",
+      "kind": "Education consultancy website",
+      "url": "https://www.trailmakerchadanichowk.com.np"
+    },
+    {
+      "name": "GhostTag — Google Play",
+      "kind": "Temporary social rooms app",
+      "url": "https://play.google.com/store/apps/details?id=com.ghosttag&hl=en-US"
+    },
+    {
+      "name": "Pocket Workshop — Google Play",
+      "kind": "Android puzzle game",
+      "url": "https://play.google.com/store/apps/details?id=com.pocketworkshop.game"
+    },
+    {
+      "name": "GovAssist Nepal",
+      "kind": "Academic frontend demo; backend/model availability unverified",
+      "url": "https://gov-assist-frontend.vercel.app"
+    }
+  ],
+  "education": [
+    {
+      "name": "B.E., Computer Engineering",
+      "detail": "Kathford International College of Engineering & Management, Tribhuvan University | 2023–2027 (expected)"
+    },
+    {
+      "name": "+2 Science",
+      "detail": "Bridgewater International College | GPA: 3.7/4.0"
+    },
+    {
+      "name": "SEE",
+      "detail": "Oxford Practical English School | GPA: 4.0/4.0"
+    }
+  ],
+  "teaching": {
+    "company": "Access Academy",
+    "title": "Computer Science Tutor & Coordinator",
+    "period": "2022–2024",
+    "bullets": [
+      "Taught computer science and programming, coordinated educational activities, and supported website and digital operations."
+    ]
+  },
+  "roles": {
+    "full-stack-developer": {
+      "title": "Full-Stack Developer",
+      "summary": "Full-stack software engineer with project leadership experience across logistics, vehicle marketplaces, restaurant POS, and mobile products. Builds React/Next.js interfaces, React Native/Expo apps, Node.js APIs, and database workflows. Hands-on with offline synchronization, real-time systems, native Android integrations, AWS deployment, code review, and mentoring.",
+      "skills": [
+        [
+          "Languages",
+          "TypeScript, JavaScript, Python, Kotlin, SQL"
+        ],
+        [
+          "Web & mobile",
+          "React, Next.js, Tailwind CSS, React Native, Expo, Expo Router"
+        ],
+        [
+          "Backend & data",
+          "Node.js, Express, NestJS, REST, GraphQL, Socket.IO, oRPC, PostgreSQL, Prisma, MongoDB, Redis, SQLite"
+        ],
+        [
+          "Delivery & tools",
+          "AWS EC2, S3-compatible storage, Docker Compose, Nginx, GitHub Actions, IAM/OIDC, Linux, Git, EAS Build/Update"
+        ]
+      ],
+      "experience": [
+        {
+          "company": "Team Bhariya",
+          "title": "Full-Stack Engineer",
+          "period": "2026–Present",
+          "bullets": [
+            "Contribute across React Native/Expo mobile, Express APIs, MongoDB, and Next.js administration for a live logistics platform.",
+            "Delivered order-status controls, invoice generation and storage, promotions, and administrative features; improved backend queries and operational workflows.",
+            "Implemented Android App Links, OTP/password-reset navigation, version enforcement, and EAS releases; worked on push-notification reliability."
+          ]
+        },
+        {
+          "company": "Geek Tech Solutions",
+          "title": "Project Lead / Full-Stack Engineer",
+          "period": "2025–2026",
+          "bullets": [
+            "Built Lenden POS workflows with offline-first coordination, cursor/delta synchronization, queued operations, and real-time restaurant ordering.",
+            "Developed Kotlin thermal-printer and barcode integrations, interactive floor/table layouts, and QR ordering experiences.",
+            "Mentored interns, reviewed code, participated in technical interviews, and coordinated product delivery."
+          ]
+        },
+        {
+          "company": "Geek Tech Solutions",
+          "title": "Apprentice Full-Stack Engineer",
+          "period": "2025",
+          "bullets": [
+            "Developed frontend and full-stack restaurant-software features, progressing into synchronization, hardware integration, and operational responsibilities."
+          ]
+        },
+        {
+          "company": "Yojana Solutions",
+          "title": "React Native Developer Intern",
+          "period": "2024–2025",
+          "bullets": [
+            "Contributed paginated messaging, reply navigation, reactions, and attachments to the Sajilo Nirman React Native app; integrated typed oRPC APIs and supported Android builds."
+          ]
+        }
+      ],
+      "projects": [
+        {
+          "name": "GadiBazar — Vehicle Marketplace",
+          "stack": "Express · Prisma · PostgreSQL · AWS EC2 · Docker",
+          "description": "Built listings, verification, approvals, auctions, enquiries, and transaction-administration workflows. Deployed Docker Compose, Nginx, PostgreSQL, and MinIO with GitHub Actions and IAM/OIDC; added request logging and backup tooling. Deployed infrastructure is staging-named."
+        },
+        {
+          "name": "Vinyas — Multi-Tenant CMS",
+          "stack": "Next.js · React Native · Express · MongoDB · GraphQL",
+          "description": "Developed tenant-scoped content, media, web/mobile administration, publishing workflows, and public GraphQL delivery. Added health checks, request IDs, integration checks, and a backup/restore rehearsal in CI."
+        },
+        {
+          "name": "Smart Bus — Tracking & ETA",
+          "stack": "React Native · Node.js · Socket.IO · Redis · PostgreSQL · Python",
+          "description": "Built live tracking, Redis event processing, batched location writes, and passenger updates. Integrated a Python/FastAPI Random Forest ETA service as an academic implementation."
+        }
+      ]
+    },
+    "app-developer": {
+      "title": "App Developer",
+      "summary": "Mobile and full-stack engineer building React Native/Expo applications for logistics, marketplaces, and restaurant operations. Experienced with messaging, push notifications, deep linking, EAS releases, offline synchronization, and Kotlin-based Android hardware integration. Builds mobile interfaces and API workflows, reviews code, and mentors developers; personal Android projects include GhostTag and Pocket Workshop.",
+      "skills": [
+        [
+          "Mobile",
+          "React Native, Expo, Expo Router, EAS Build/Update, Android App Links, push notifications"
+        ],
+        [
+          "Languages & UI",
+          "TypeScript, JavaScript, Kotlin, React, Next.js, Tailwind CSS"
+        ],
+        [
+          "Integration & data",
+          "REST, oRPC, Socket.IO, Node.js, Express, NestJS, SQLite, PostgreSQL, MongoDB, Redis"
+        ],
+        [
+          "Engineering",
+          "Offline synchronization, queued operations, thermal printing, barcode workflows, Git, Docker; Godot/GDScript for Android games"
+        ]
+      ],
+      "experience": [
+        {
+          "company": "Team Bhariya",
+          "title": "Full-Stack Engineer",
+          "period": "2026–Present",
+          "bullets": [
+            "Develop mobile workflows for a live logistics platform using React Native/Expo, with contributions to Express/MongoDB APIs and Next.js administration.",
+            "Implemented Android App Links, OTP/password-reset navigation, version enforcement, and EAS build/update release workflows.",
+            "Worked on push-notification reliability, order-status flows, and invoice generation and storage."
+          ]
+        },
+        {
+          "company": "Geek Tech Solutions",
+          "title": "Project Lead / Full-Stack Engineer",
+          "period": "2025–2026",
+          "bullets": [
+            "Built offline-first POS coordination with cursor/delta updates, queued operations, and real-time restaurant ordering.",
+            "Developed Kotlin-based Android thermal-printer and barcode integrations, interactive floor/table layouts, and QR ordering workflows.",
+            "Mentored interns, reviewed code, participated in technical interviews, and coordinated delivery."
+          ]
+        },
+        {
+          "company": "Geek Tech Solutions",
+          "title": "Apprentice Full-Stack Engineer",
+          "period": "2025",
+          "bullets": [
+            "Developed frontend and full-stack restaurant-software features, progressing into synchronization and Android hardware-integration responsibilities."
+          ]
+        },
+        {
+          "company": "Yojana Solutions",
+          "title": "React Native Developer Intern",
+          "period": "2024–2025",
+          "bullets": [
+            "Contributed to the Sajilo Nirman construction-materials marketplace app using React Native.",
+            "Implemented paginated messaging history, reply navigation, reactions, and attachments; integrated typed oRPC APIs and supported Android builds."
+          ]
+        }
+      ],
+      "projects": [
+        {
+          "name": "GhostTag — Temporary Social Rooms",
+          "stack": "React Native · Expo · NestJS · PostgreSQL · Prisma · Redis · Socket.IO",
+          "description": "Built temporary rooms, memberships, and real-time messaging across an Expo client and NestJS API. Used shared TypeScript contracts and background room-lifecycle processing. Personal Android app listed on Google Play."
+        },
+        {
+          "name": "Pocket Workshop — Android Puzzle Game",
+          "stack": "Godot · GDScript · Android · AdMob",
+          "description": "Built a 300-stage routing puzzle with saved onboarding, local progression, town restoration, and optional rewarded-ad hint credits. Added route-validation tooling. Personal game published on Google Play."
+        },
+        {
+          "name": "Vinyas — Web & Mobile CMS",
+          "stack": "React Native · Next.js · Express · MongoDB · GraphQL",
+          "description": "Built content templates and web/mobile editorial workflows for tenant-specific content, media, drafts, and publishing. Live web platform with a mobile content-administration client."
+        }
+      ]
+    }
+  }
+}
