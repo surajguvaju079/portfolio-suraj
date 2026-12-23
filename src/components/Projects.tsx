@@ -1,6 +1,7 @@
 "use client";
 import Image from "next/image";
 import Link from "next/link";
+import { ProjectGallery } from "@/components/ProjectGallery";
 import { useState } from "react";
 import { Code2, Github, Layers, Radio, Terminal } from "lucide-react";
 import {
@@ -19,6 +20,17 @@ export function ProjectVisual({
   project: Project;
   priority?: boolean;
 }) {
+  if (project.screenshots?.length)
+    return (
+      <ProjectGallery
+        name={project.name}
+        screenshots={project.screenshots}
+        theme={project.theme}
+        interactive={priority}
+        expanded={priority}
+        priority={priority}
+      />
+    );
   if (project.secondaryImage)
     return (
       <div className={`project-media game-screens ${project.theme}`}>
@@ -122,7 +134,7 @@ export default function Projects() {
           </div>
           <p>
             Real products. Specific problems.
-            <br />{" "}A closer look at the work behind them.
+            <br /> A closer look at the work behind them.
           </p>
         </div>
         <div className="project-toolbar">
