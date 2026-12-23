@@ -2447,3 +2447,74 @@ em {
 .cv-extra-downloads a:hover {
   color: var(--accent);
 }
+
+/* Locally cached logo badges match the GitHub profile's stack presentation. */
+.skills-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--line);
+}
+.skills-heading > .eyebrow {
+  color: var(--muted);
+}
+.skills-heading > a {
+  font-size: 0.75rem;
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+.skill-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px 8px;
+  list-style: none;
+  padding: 0;
+  margin-top: 14px;
+}
+.skill-badges li {
+  display: flex;
+  align-items: center;
+  max-width: 100%;
+}
+.skill-logo {
+  display: block;
+  height: 28px;
+  width: auto;
+  max-width: 100%;
+  border-radius: 3px;
+}
+.skill-capability {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 28px;
+  padding: 4px 10px;
+  border: 1px solid #596a52;
+  border-radius: 3px;
+  color: #d8e7ce;
+  background: #263323;
+  font-size: 0.8125rem;
+  line-height: 1.4;
+}
+.skill-capability svg {
+  color: #b9d49f;
+  flex-shrink: 0;
+}
+.skill-row {
+  padding-block: 24px;
+}
+.skill-row h3 {
+  font-size: 0.9375rem;
+}
+@media (max-width: 480px) {
+  .skill-badges {
+    gap: 8px 6px;
+  }
+  .skill-logo {
+    height: 26px;
+  }
+}

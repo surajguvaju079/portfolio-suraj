@@ -728,25 +728,380 @@ export const experience = [
   },
 ];
 
-export const skillGroups = [
+export interface SkillTool {
+  name: string;
+  badge?: { src: string; width: number; height: number };
+  icon?: "api" | "database" | "ai" | "rag";
+}
+const toolGroups: { title: string; tools: SkillTool[] }[] = [
   {
     title: "Web & mobile",
-    items:
-      "React, Next.js, React Native, Expo, TypeScript, Tailwind CSS, Kotlin, EAS Build/Update",
+    tools: [
+      {
+        name: "React",
+        badge: {
+          src: "/stack/react.svg",
+          width: 59,
+          height: 20,
+        },
+      },
+      {
+        name: "React Native",
+        badge: {
+          src: "/stack/react-native.svg",
+          width: 97,
+          height: 20,
+        },
+      },
+      {
+        name: "Expo",
+        badge: {
+          src: "/stack/expo.svg",
+          width: 55,
+          height: 20,
+        },
+      },
+      {
+        name: "Next.js",
+        badge: {
+          src: "/stack/next-js.svg",
+          width: 67,
+          height: 20,
+        },
+      },
+      {
+        name: "TypeScript",
+        badge: {
+          src: "/stack/typescript.svg",
+          width: 87,
+          height: 20,
+        },
+      },
+      {
+        name: "JavaScript",
+        badge: {
+          src: "/stack/javascript.svg",
+          width: 85,
+          height: 20,
+        },
+      },
+      {
+        name: "Tailwind CSS",
+        badge: {
+          src: "/stack/tailwind-css.svg",
+          width: 99,
+          height: 20,
+        },
+      },
+      {
+        name: "Kotlin",
+        badge: {
+          src: "/stack/kotlin.svg",
+          width: 59,
+          height: 20,
+        },
+      },
+    ],
   },
   {
-    title: "Backend & data",
-    items:
-      "Node.js, Express, NestJS, REST, Socket.IO, PostgreSQL, Prisma, MongoDB, Redis, SQLite",
+    title: "Backend & APIs",
+    tools: [
+      {
+        name: "Node.js",
+        badge: {
+          src: "/stack/node-js.svg",
+          width: 69,
+          height: 20,
+        },
+      },
+      {
+        name: "Express.js",
+        badge: {
+          src: "/stack/express-js.svg",
+          width: 85,
+          height: 20,
+        },
+      },
+      {
+        name: "NestJS",
+        badge: {
+          src: "/stack/nestjs.svg",
+          width: 65,
+          height: 20,
+        },
+      },
+      {
+        name: "FastAPI",
+        badge: {
+          src: "/stack/fastapi.svg",
+          width: 69,
+          height: 20,
+        },
+      },
+      {
+        name: "Socket.IO",
+        badge: {
+          src: "/stack/socket-io.svg",
+          width: 83,
+          height: 20,
+        },
+      },
+      {
+        name: "Prisma",
+        badge: {
+          src: "/stack/prisma.svg",
+          width: 65,
+          height: 20,
+        },
+      },
+      {
+        name: "GraphQL",
+        badge: {
+          src: "/stack/graphql.svg",
+          width: 77,
+          height: 20,
+        },
+      },
+      {
+        name: "REST APIs",
+        icon: "api",
+      },
+    ],
   },
   {
-    title: "Infrastructure & delivery",
-    items:
-      "AWS EC2, Docker, Docker Compose, Nginx, GitHub Actions, IAM/OIDC, S3-compatible storage, Linux",
+    title: "Databases & retrieval",
+    tools: [
+      {
+        name: "PostgreSQL",
+        badge: {
+          src: "/stack/postgresql.svg",
+          width: 91,
+          height: 20,
+        },
+      },
+      {
+        name: "MongoDB",
+        badge: {
+          src: "/stack/mongodb.svg",
+          width: 81,
+          height: 20,
+        },
+      },
+      {
+        name: "Redis",
+        badge: {
+          src: "/stack/redis.svg",
+          width: 57,
+          height: 20,
+        },
+      },
+      {
+        name: "MySQL",
+        badge: {
+          src: "/stack/mysql.svg",
+          width: 67,
+          height: 20,
+        },
+      },
+      {
+        name: "SQLite",
+        badge: {
+          src: "/stack/sqlite.svg",
+          width: 65,
+          height: 20,
+        },
+      },
+      {
+        name: "ChromaDB",
+        icon: "database",
+      },
+    ],
   },
   {
-    title: "Beyond the application",
-    items:
-      "Python, pandas, scikit-learn, Godot, GDScript, technical mentoring, code reviews",
+    title: "Cloud & delivery",
+    tools: [
+      {
+        name: "AWS",
+        badge: {
+          src: "/stack/aws.svg",
+          width: 114,
+          height: 28,
+        },
+      },
+      {
+        name: "EC2",
+        badge: {
+          src: "/stack/ec2.svg",
+          width: 110,
+          height: 28,
+        },
+      },
+      {
+        name: "S3",
+        badge: {
+          src: "/stack/s3.svg",
+          width: 101,
+          height: 28,
+        },
+      },
+      {
+        name: "IAM",
+        badge: {
+          src: "/stack/iam.svg",
+          width: 85,
+          height: 28,
+        },
+      },
+      {
+        name: "Cloudflare",
+        badge: {
+          src: "/stack/cloudflare.svg",
+          width: 130,
+          height: 28,
+        },
+      },
+      {
+        name: "Docker",
+        badge: {
+          src: "/stack/docker.svg",
+          width: 98,
+          height: 28,
+        },
+      },
+      {
+        name: "Nginx",
+        badge: {
+          src: "/stack/nginx.svg",
+          width: 88,
+          height: 28,
+        },
+      },
+      {
+        name: "Linux",
+        badge: {
+          src: "/stack/linux.svg",
+          width: 86,
+          height: 28,
+        },
+      },
+      {
+        name: "Ubuntu",
+        badge: {
+          src: "/stack/ubuntu.svg",
+          width: 98,
+          height: 28,
+        },
+      },
+      {
+        name: "GitHub Actions",
+        badge: {
+          src: "/stack/github-actions.svg",
+          width: 160,
+          height: 28,
+        },
+      },
+      {
+        name: "GitLab CI/CD",
+        badge: {
+          src: "/stack/gitlab-ci-cd.svg",
+          width: 139,
+          height: 28,
+        },
+      },
+    ],
+  },
+  {
+    title: "AI & data",
+    tools: [
+      {
+        name: "Python",
+        badge: {
+          src: "/stack/python.svg",
+          width: 67,
+          height: 20,
+        },
+      },
+      {
+        name: "Pandas",
+        badge: {
+          src: "/stack/pandas.svg",
+          width: 67,
+          height: 20,
+        },
+      },
+      {
+        name: "scikit-learn",
+        badge: {
+          src: "/stack/scikit-learn.svg",
+          width: 89,
+          height: 20,
+        },
+      },
+      {
+        name: "AI",
+        icon: "ai",
+      },
+      {
+        name: "RAG",
+        icon: "rag",
+      },
+    ],
+  },
+  {
+    title: "Tools & observability",
+    tools: [
+      {
+        name: "Git",
+        badge: {
+          src: "/stack/git.svg",
+          width: 43,
+          height: 20,
+        },
+      },
+      {
+        name: "Postman",
+        badge: {
+          src: "/stack/postman.svg",
+          width: 75,
+          height: 20,
+        },
+      },
+      {
+        name: "Swagger",
+        badge: {
+          src: "/stack/swagger.svg",
+          width: 77,
+          height: 20,
+        },
+      },
+      {
+        name: "Grafana",
+        badge: {
+          src: "/stack/grafana.svg",
+          width: 107,
+          height: 28,
+        },
+      },
+      {
+        name: "Loki",
+        badge: {
+          src: "/stack/loki.svg",
+          width: 144,
+          height: 28,
+        },
+      },
+      {
+        name: "Godot",
+        badge: {
+          src: "/stack/godot.svg",
+          width: 61,
+          height: 20,
+        },
+      },
+    ],
   },
 ];
+export const skillGroups = toolGroups.map((group) => ({
+  ...group,
+  items: group.tools.map((tool) => tool.name).join(", "),
+}));

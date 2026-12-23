@@ -1,4 +1,13 @@
+import Image from "next/image";
+import { BrainCircuit, Braces, Database, Network } from "lucide-react";
 import { skillGroups } from "@/lib/portfolio";
+const CAPABILITY_ICONS = {
+  ai: BrainCircuit,
+  api: Braces,
+  database: Database,
+  rag: Network,
+};
+
 export default function About() {
   return (
     <section
@@ -40,11 +49,43 @@ export default function About() {
         </div>
       </div>
       <div className="skills-panel">
-        <p className="eyebrow">What I work with</p>
+        <div className="skills-heading">
+          <p className="eyebrow">What I work with</p>
+          <a
+            href="https://github.com/surajguvaju079"
+            target="_blank"
+            rel="noreferrer"
+          >
+            Stack on GitHub
+          </a>
+        </div>
         {skillGroups.map((group) => (
           <div className="skill-row" key={group.title}>
             <h3>{group.title}</h3>
-            <p>{group.items}</p>
+            <ul className="skill-badges" aria-label={group.title + " tools"}>
+              {group.tools.map((tool) => {
+                const Icon = CAPABILITY_ICONS[tool.icon ?? "api"];
+                return (
+                  <li key={tool.name}>
+                    {tool.badge ? (
+                      <Image
+                        src={tool.badge.src}
+                        alt={tool.name}
+                        width={tool.badge.width}
+                        height={tool.badge.height}
+                        unoptimized
+                        className="skill-logo"
+                      />
+                    ) : (
+                      <span className="skill-capability">
+                        <Icon size={17} strokeWidth={1.6} aria-hidden="true" />
+                        {tool.name}
+                      </span>
+                    )}
+                  </li>
+                );
+              })}
+            </ul>
           </div>
         ))}
         <div className="education-note">
