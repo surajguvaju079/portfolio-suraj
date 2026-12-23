@@ -114,11 +114,8 @@ export function ProjectVisual({
 }
 export default function Projects() {
   const [active, setActive] = useState<Discipline>("All work");
-  const [showAll, setShowAll] = useState(false);
-  const filtered = projects.filter((p) =>
-    active === "All work"
-      ? showAll || p.featured
-      : p.disciplines.includes(active)
+  const filtered = projects.filter(
+    (project) => active === "All work" || project.disciplines.includes(active)
   );
   return (
     <section
@@ -133,8 +130,8 @@ export default function Projects() {
             <h2 id="work-title">A few things I’ve built.</h2>
           </div>
           <p>
-            Real products. Specific problems.
-            <br /> A closer look at the work behind them.
+            Live websites and apps first.
+            <br /> Then prototypes, academic work, and experiments.
           </p>
         </div>
         <div className="project-toolbar">
@@ -197,14 +194,6 @@ export default function Projects() {
         </div>
         {active === "All work" && (
           <div className="more-projects">
-            <button
-              className="button button-outline"
-              onClick={() => setShowAll(!showAll)}
-            >
-              {showAll
-                ? "Show selected work"
-                : `Explore all ${projects.length} projects`}
-            </button>
             <a
               className="text-link"
               href={`${profile.github}?tab=repositories`}

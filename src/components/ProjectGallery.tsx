@@ -95,8 +95,20 @@ export function ProjectGallery({
         )}
         {mobile.length > 0 && (
           <div className={styles.phones}>
-            {mobile.map((screen) => (
-              <div key={screen.src} className={styles.phone}>
+            {mobile.map((screen, index) => (
+              <div
+                key={screen.src}
+                className={styles.phone}
+                data-fan={
+                  mobile.length === 1
+                    ? "center"
+                    : index === 0
+                    ? "left"
+                    : index === mobile.length - 1
+                    ? "right"
+                    : "center"
+                }
+              >
                 <Image
                   src={screen.src}
                   alt={screen.alt}
