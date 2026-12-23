@@ -26,7 +26,7 @@ Team Bhariya
 
 2026–Present
 
-Project Lead / Full-Stack Engineer
+ Full-Stack Engineer
 
 Lead engineering contributions across a React Native/Expo app, Node.js/Express APIs, MongoDB, and Next.js administration for a live logistics platform.
 
@@ -99,7 +99,7 @@ TEACHING & COORDINATION
 
 Access Academy
 
-2022–Present
+2022–2024
 
 Computer Science Tutor & Coordinator
 
